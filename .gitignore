@@ -1,0 +1,8 @@
+*.keystore
+keystore.properties
+*.apk
+*.idsig
+contrato*.pdf
+boletos*.pdf
+comprovantes/
+.env
